@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://nicolasrufinomdmscnutritiondiabetology.vilanovailageltru.info/sitemap.xml
+Sitemap: https://nicolas-rufino-m-d-msc-nutrition-diabetology.vilanovailageltru.info/sitemap.xml

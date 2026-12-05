@@ -1,10 +1,10 @@
 # Nicolas Rufino M.D. MSc Nutrition & Diabetology
 
-> Consulta mèdica a Carrer de Sant Josep, 21, Vilanova i la Geltrú. Nicolas Rufino M.D. MSc Nutrition & Diabetology, amb atenció directa i telèfon de contacte.
+> Consulta mèdica a Carrer de Sant Josep, 21, , Vilanova i la Geltrú. Nicolas Rufino M.D. MSc Nutrition & Diabetology, amb atenció directa i telèfon de contacte.
 
 Consulta mèdica · Vilanova i la Geltrú.
 
-Nicolas Rufino M.D. MSc Nutrition & Diabetology és consulta mèdica a Carrer de Sant Josep, 21, a Vilanova i la Geltrú.
+Nicolas Rufino M.D. MSc Nutrition & Diabetology és consulta mèdica a Carrer de Sant Josep, 21, , a Vilanova i la Geltrú.
 El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.
 
 ## Què s'hi fa
@@ -48,11 +48,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://nicolasrufinomdmscnutritiondiabetology.vilanovailageltru.info/) — default
-- [Español](https://nicolasrufinomdmscnutritiondiabetology.vilanovailageltru.info/es/)
-- [English](https://nicolasrufinomdmscnutritiondiabetology.vilanovailageltru.info/en/)
+- [Català](https://nicolas-rufino-m-d-msc-nutrition-diabetology.vilanovailageltru.info/) — default
+- [Español](https://nicolas-rufino-m-d-msc-nutrition-diabetology.vilanovailageltru.info/es/)
+- [English](https://nicolas-rufino-m-d-msc-nutrition-diabetology.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://nicolasrufinomdmscnutritiondiabetology.vilanovailageltru.info
-- Sitemap: https://nicolasrufinomdmscnutritiondiabetology.vilanovailageltru.info/sitemap.xml
+- Home: https://nicolas-rufino-m-d-msc-nutrition-diabetology.vilanovailageltru.info
+- Sitemap: https://nicolas-rufino-m-d-msc-nutrition-diabetology.vilanovailageltru.info/sitemap.xml
